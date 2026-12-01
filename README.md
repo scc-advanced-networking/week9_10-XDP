@@ -36,6 +36,8 @@ Most of the required components are included in this devcontainer or built from 
 
 Each tutorial directory contains its own `README.md` and `Makefile`. In general, the workflow is:
 
+> Please make sure that you read the prior line. Make sure that prior to running 'make start' you are in the correct directory in the file structure. I.e. you are in 'Tutorial1-XDPbasics'
+
 1. Enter the tutorial directory.
 2. Run `make` to build the kernel and user-space artifacts for that exercise.
 3. Run `make start` to start the Mininet topology when the exercise requires it.
