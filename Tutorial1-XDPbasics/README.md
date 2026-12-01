@@ -151,6 +151,8 @@ $ make start
 You can then load the `xdp_pass_kern.o` program to the `h1-eth0` interface of host h1 using the xdp-loader:
 
 ```bash
+mininet> h1 mount -t bpf bpf /sys/fs/bpf/
+mininet> h2 mount -t bpf bpf /sys/fs/bpf/
 mininet> h1 xdp-loader load -m skb h1-eth0 xdp_pass_kern.o
 ```
 
